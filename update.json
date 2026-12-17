@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "min_version": "1.0.0",
+  "required": false,
+  "released": "2026-12-17",
+  "notes": {
+    "en": "First public release of BT4 Drive.",
+    "bn": "BT4 Drive-এর প্রথম পাবলিক রিলিজ।"
+  },
+  "page": "https://github.com/bt4team/bt4-drive/releases/latest",
+  "downloads": {
+    "android-arm64": "https://github.com/bt4team/bt4-drive/releases/latest/download/BT4-Drive-android-arm64.apk",
+    "android-arm": "https://github.com/bt4team/bt4-drive/releases/latest/download/BT4-Drive-android-armv7.apk",
+    "windows": "https://github.com/bt4team/bt4-drive/releases/latest/download/BT4-Drive-windows-x64-setup.exe",
+    "linux-deb": "https://github.com/bt4team/bt4-drive/releases/latest/download/BT4-Drive-linux-amd64.deb"
+  }
+}
